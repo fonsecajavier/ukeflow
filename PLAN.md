@@ -1072,7 +1072,8 @@ ukeflow/
     ├── y-si-hacemos-un-muneco.json    # Romina Marroquín Payró - Frozen (D#)
     ├── un-mundo-ideal.json            # Analy & Demián Bichir - Aladdin (D, modulates to F and F#)
     ├── just-the-two-of-us.json        # Grover Washington Jr. feat. Bill Withers (C)
-    └── colgando-en-tus-manos.json     # Carlos Baute ft. Marta Sánchez (F)
+    ├── colgando-en-tus-manos.json     # Carlos Baute ft. Marta Sánchez (F)
+    └── fabula-ancestral.json          # Rocío Banquells y Manuel Mijares - La bella y la bestia, versión fácil (D)
 ```
 
 ### JavaScript Module Organization
