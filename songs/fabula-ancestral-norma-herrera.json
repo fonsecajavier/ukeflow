@@ -1,0 +1,549 @@
+{
+  "title": "Fábula Ancestral",
+  "artist": "Norma Herrera (La bella y la bestia)",
+  "key": "F",
+  "spotify": "https://open.spotify.com/track/0kXW9pLeOQpzRlSLhdglM3",
+  "lines": [
+    {
+      "lyrics": "  Fábula ancestral",
+      "chords": [
+        {
+          "chord": "F",
+          "position": 0
+        },
+        {
+          "chord": "Bb/F",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "  sueño hecho verdad",
+      "chords": [
+        {
+          "chord": "F",
+          "position": 0
+        },
+        {
+          "chord": "Bb/F",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "  belleza y fealdad",
+      "chords": [
+        {
+          "chord": "F",
+          "position": 0
+        },
+        {
+          "chord": "Am7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "juntos hallaràn",
+      "chords": [
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "lyrics": "más que una amistad",
+      "chords": [
+        {
+          "chord": "Bb/C",
+          "position": 16
+        },
+        {
+          "chord": "C7",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "lyrics": "  Algo allí cambió",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "G/D",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "  en su corazón",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "Am7",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "lyrics": "una historia ideal",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "mágico  final",
+      "chords": [
+        {
+          "chord": "D/F#",
+          "position": 4
+        },
+        {
+          "chord": "Em7",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "lyrics": "bella y bestia son",
+      "chords": [
+        {
+          "chord": "G/A",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "Siempre será igual",
+      "chords": [
+        {
+          "chord": "F#m7",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "  siempre sin pensar",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "F#m7",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "  siempre existirá",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "F#m7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "como la verdad",
+      "chords": [
+        {
+          "chord": "Bm7",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "de que el sol saldrá",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "uoh uoh uoh hoo",
+      "chords": [
+        {
+          "chord": "G/A",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "ooooh",
+      "chords": [
+        {
+          "chord": "G/D",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 5
+        },
+        {
+          "chord": "G/D",
+          "position": 8
+        },
+        {
+          "chord": "Bm7",
+          "position": 12
+        },
+        {
+          "chord": "F#m7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "(instrumental)",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "G/A",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "lyrics": "Fábula ancestral",
+      "chords": [
+        {
+          "chord": "F#m7",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "lyrics": "  canto celestial",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "F#m7",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "  es tan singular",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "F#m7",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "que te hace cambiar",
+      "chords": [
+        {
+          "chord": "B7",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "lo que estaba mal",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "uoh, uoh, uoho",
+      "chords": [
+        {
+          "chord": "Bb",
+          "position": 0
+        },
+        {
+          "chord": "F/A",
+          "position": 5
+        },
+        {
+          "chord": "C/D",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "lyrics": "  Fábula ancestral",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C/G",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "  canto celestial",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C/G",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "  es tan singular",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "Bm7",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "que te hace cambiar",
+      "chords": [
+        {
+          "chord": "Em7",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "lo que estaba mal",
+      "chords": [
+        {
+          "chord": "Cmaj7",
+          "position": 0
+        },
+        {
+          "chord": "C/D",
+          "position": 14
+        },
+        {
+          "chord": "D7",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "  Siempre como el sol",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 0
+        },
+        {
+          "chord": "A/E",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "(siempre como el sol)",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "surge la ilusión",
+      "chords": [
+        {
+          "chord": "Bm7",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "lyrics": "fábula ancestral",
+      "chords": [
+        {
+          "chord": "E7",
+          "position": 0
+        },
+        {
+          "chord": "A",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "música inmortal",
+      "chords": [
+        {
+          "chord": "E/G#",
+          "position": 4
+        },
+        {
+          "chord": "F#m7",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "lyrics": "bella y bestia son",
+      "chords": [
+        {
+          "chord": "A/B",
+          "position": 0
+        },
+        {
+          "chord": "E",
+          "position": 16
+        },
+        {
+          "chord": "B/D#",
+          "position": 20
+        },
+        {
+          "chord": "C#m7",
+          "position": 25
+        }
+      ]
+    },
+    {
+      "lyrics": "Fábula ancestral",
+      "chords": [
+        {
+          "chord": "C#m/B",
+          "position": 0
+        },
+        {
+          "chord": "A",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "música inmortal",
+      "chords": [
+        {
+          "chord": "E/G#",
+          "position": 4
+        },
+        {
+          "chord": "F#m7",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "bella y bestia son",
+      "chords": [
+        {
+          "chord": "A/B",
+          "position": 0
+        },
+        {
+          "chord": "E",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "(instrumental)",
+      "chords": [
+        {
+          "chord": "A/E",
+          "position": 0
+        },
+        {
+          "chord": "E",
+          "position": 5
+        },
+        {
+          "chord": "A/E",
+          "position": 9
+        },
+        {
+          "chord": "F#m7b5/C",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "(instrumental)",
+      "chords": [
+        {
+          "chord": "E/B",
+          "position": 0
+        },
+        {
+          "chord": "F#/A#",
+          "position": 5
+        },
+        {
+          "chord": "Amaj7",
+          "position": 11
+        },
+        {
+          "chord": "E/G#",
+          "position": 17
+        },
+        {
+          "chord": "F#m7",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Bella y Bestia son.",
+      "chords": [
+        {
+          "chord": "A/B",
+          "position": 0
+        },
+        {
+          "chord": "E",
+          "position": 15
+        }
+      ]
+    }
+  ]
+}
