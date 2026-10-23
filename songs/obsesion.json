@@ -1,0 +1,706 @@
+{
+  "title": "Obsesión",
+  "artist": "Peter Manjarrés",
+  "key": "D#",
+  "spotify": "https://open.spotify.com/track/46pI1pvEp4ueEofBO7VE4S",
+  "lines": [
+    {
+      "lyrics": "Qué dice tu mirada",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "A#",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "qué cosa extraña tus ojos tienen",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 0
+        },
+        {
+          "chord": "Cm",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "cuando miro tu foto",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "A#",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "una rara obsesión me detiene",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 0
+        },
+        {
+          "chord": "Cm",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Dios mio, tú que eres el creador",
+      "chords": [
+        {
+          "chord": "G#",
+          "position": 0
+        },
+        {
+          "chord": "A#",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "de todas las cosas mas bellas",
+      "chords": [
+        {
+          "chord": "Gm7",
+          "position": 4
+        },
+        {
+          "chord": "Cm",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "lyrics": "que hay en el mundo",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "por qué no escuchas hoy mis peticiones",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 11
+        },
+        {
+          "chord": "D#",
+          "position": 32
+        },
+        {
+          "chord": "D#7",
+          "position": 37
+        }
+      ]
+    },
+    {
+      "lyrics": "hicistes medicos pa' todos los males",
+      "chords": [
+        {
+          "chord": "G#",
+          "position": 0
+        },
+        {
+          "chord": "A#",
+          "position": 14
+        },
+        {
+          "chord": "Gm7",
+          "position": 32
+        }
+      ]
+    },
+    {
+      "lyrics": "pero por qué no creaste uno",
+      "chords": [
+        {
+          "chord": "Cm",
+          "position": 10
+        },
+        {
+          "chord": "Fm7",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "que pueda curar un mal de amores",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 10
+        },
+        {
+          "chord": "D#",
+          "position": 26
+        }
+      ]
+    },
+    {
+      "lyrics": "yo quisiera que la tierra girara al revés",
+      "chords": [
+        {
+          "chord": "A#m7",
+          "position": 0
+        },
+        {
+          "chord": "D#7",
+          "position": 10
+        },
+        {
+          "chord": "G#",
+          "position": 20
+        },
+        {
+          "chord": "A#",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "para hacerme pequeño y volver a nacer",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 16
+        },
+        {
+          "chord": "C#",
+          "position": 26
+        },
+        {
+          "chord": "C7",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "y no tener que volver a extrañarte",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "ni en tu fotografía mirarme",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 18
+        },
+        {
+          "chord": "C#",
+          "position": 23
+        },
+        {
+          "chord": "C7",
+          "position": 25
+        }
+      ]
+    },
+    {
+      "lyrics": "ni llevarte fundida en mi pecho",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "como si fueras parte de mí",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "C#",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "Barranquilla, ciudad de cantores",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "G#",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "de vallenatos y de acordeones",
+      "chords": [
+        {
+          "chord": "A#",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 16
+        },
+        {
+          "chord": "C#",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "lyrics": "ella adorna tus calles, decíle",
+      "chords": [
+        {
+          "chord": "C7",
+          "position": 0
+        },
+        {
+          "chord": "Fm7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "que le deseo que sea feliz",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "C#",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "que es la ultima canción que compongo",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "G#",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "que no creo volver a enamorarme",
+      "chords": [
+        {
+          "chord": "A#",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 19
+        },
+        {
+          "chord": "C#",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "pero dimé cómo hiciste, negra",
+      "chords": [
+        {
+          "chord": "C7",
+          "position": 0
+        },
+        {
+          "chord": "Fm7",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "lyrics": "pa' olvidarte de mí",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "La gente me critica",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "A#",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "porque ahora ya no soy parrandero",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 0
+        },
+        {
+          "chord": "Cm",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "con tu partida, negra",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "A#",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "siento más frio, muero en silencio",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 0
+        },
+        {
+          "chord": "Cm",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "cuida bien mis retoños,",
+      "chords": [
+        {
+          "chord": "G#",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "porque tú sabes que yo los quiero",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 0
+        },
+        {
+          "chord": "Gm7",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "Dios mío dame fuerzas",
+      "chords": [
+        {
+          "chord": "Cm",
+          "position": 0
+        },
+        {
+          "chord": "Fm7",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "pa' continuar con este canto",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 23
+        },
+        {
+          "chord": "D#7",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "lyrics": "recuerdo un mes de octubre tu cumpleaños",
+      "chords": [
+        {
+          "chord": "G#",
+          "position": 0
+        },
+        {
+          "chord": "Fm7",
+          "position": 19
+        }
+      ]
+    },
+    {
+      "lyrics": "te juro que trato y no he podido",
+      "chords": [
+        {
+          "chord": "Gm7",
+          "position": 0
+        },
+        {
+          "chord": "Cm",
+          "position": 26
+        }
+      ]
+    },
+    {
+      "lyrics": "busca el remedio para olvidarlo",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 0
+        },
+        {
+          "chord": "A#7",
+          "position": 16
+        },
+        {
+          "chord": "D#",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "yo quisiera que la tierra girara al revés",
+      "chords": [
+        {
+          "chord": "A#m7",
+          "position": 0
+        },
+        {
+          "chord": "D#7",
+          "position": 10
+        },
+        {
+          "chord": "G#",
+          "position": 20
+        },
+        {
+          "chord": "A#",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "para hacerme pequeño y volver a nacer ...",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 16
+        },
+        {
+          "chord": "C#",
+          "position": 26
+        },
+        {
+          "chord": "C7",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "y no tener que volver a extrañarte",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "ni en tu fotografía mirarme",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 16
+        },
+        {
+          "chord": "C#",
+          "position": 22
+        },
+        {
+          "chord": "C7",
+          "position": 26
+        }
+      ]
+    },
+    {
+      "lyrics": "ni llevarte fundida en mi pecho",
+      "chords": [
+        {
+          "chord": "Fm7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "como si fueras parte de mí",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "C#",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "lyrics": "Barranquilla, ciudad de cantores",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "G#",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "de vallenatos y de acordeones",
+      "chords": [
+        {
+          "chord": "A#",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 16
+        },
+        {
+          "chord": "C#",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "lyrics": "ella adorna tus calles, decíle",
+      "chords": [
+        {
+          "chord": "C7",
+          "position": 0
+        },
+        {
+          "chord": "Fm7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "que le deseo que sea feliz",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "C#",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "que es la ultima canción que compongo",
+      "chords": [
+        {
+          "chord": "D#",
+          "position": 0
+        },
+        {
+          "chord": "G#",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "que no creo volver a enamorarme",
+      "chords": [
+        {
+          "chord": "A#",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 19
+        },
+        {
+          "chord": "C#",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "pero dimé cómo hiciste, negra",
+      "chords": [
+        {
+          "chord": "C7",
+          "position": 0
+        },
+        {
+          "chord": "Fm7",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "lyrics": "pa' olvidarte de mí",
+      "chords": [
+        {
+          "chord": "A#7",
+          "position": 0
+        },
+        {
+          "chord": "D#",
+          "position": 14
+        }
+      ]
+    }
+  ]
+}
