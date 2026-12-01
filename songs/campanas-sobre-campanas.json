@@ -1,0 +1,583 @@
+{
+  "title": "Campanas sobre campanas",
+  "artist": "Villancicos Populares",
+  "key": "E",
+  "spotify": "https://open.spotify.com/track/29UlUQ58Oo0EBCCDahfiI4",
+  "lines": [
+    {
+      "section": "Intro"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 0
+        },
+        {
+          "chord": "B",
+          "position": 3
+        },
+        {
+          "chord": "E",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Campana sobre campana",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 1
+        },
+        {
+          "chord": "B",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Y sobre campana una",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Asómate a la ventana",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Verás el niño en la cuna",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Belén, campanas de Belén",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 11
+        },
+        {
+          "chord": "E",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Que los ángeles tocan",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 5
+        },
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "¿Qué nuevas me traéis?",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 6
+        },
+        {
+          "chord": "E",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "  Recogido tu rebaño",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "¿A dónde vas, pastorcito?",
+      "chords": [
+        {
+          "chord": "F#",
+          "position": 7
+        },
+        {
+          "chord": "B",
+          "position": 15
+        },
+        {
+          "chord": "E",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy a llevar al portal",
+      "chords": []
+    },
+    {
+      "lyrics": "Requesón, manteca y vino",
+      "chords": [
+        {
+          "chord": "F#",
+          "position": 6
+        },
+        {
+          "chord": "B",
+          "position": 14
+        },
+        {
+          "chord": "E",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Belén, campanas de Belén",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 11
+        },
+        {
+          "chord": "E",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Que los ángeles tocan",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 5
+        },
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "¿Qué nuevas me traéis?",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 6
+        },
+        {
+          "chord": "E",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "Third Part"
+    },
+    {
+      "lyrics": "Campana sobre campana",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 1
+        },
+        {
+          "chord": "B",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Y sobre campana dos",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Asómate a la ventana",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Porque está naciendo Dios",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Belén, campanas de Belén",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 11
+        },
+        {
+          "chord": "E",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Que los ángeles tocan",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 5
+        },
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "¿Qué nuevas me traéis?",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 6
+        },
+        {
+          "chord": "E",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "Fourth Part"
+    },
+    {
+      "lyrics": "  Caminando a medianoche",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "¿Dónde caminas, pastor?",
+      "chords": [
+        {
+          "chord": "F#",
+          "position": 8
+        },
+        {
+          "chord": "B",
+          "position": 12
+        },
+        {
+          "chord": "E",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Le llevo al niño que nace",
+      "chords": []
+    },
+    {
+      "lyrics": "Como Dios mi corazón",
+      "chords": [
+        {
+          "chord": "F#",
+          "position": 6
+        },
+        {
+          "chord": "B",
+          "position": 14
+        },
+        {
+          "chord": "E",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Belén, campanas de Belén",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 11
+        },
+        {
+          "chord": "E",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Que los ángeles tocan",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 5
+        },
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "¿Qué nuevas me traéis?",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 6
+        },
+        {
+          "chord": "E",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Campana sobre campana",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 1
+        },
+        {
+          "chord": "B",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Y sobre campana una",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Asómate a la ventana",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Verás el niño en la cuna",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Belén, campanas de Belén",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 11
+        },
+        {
+          "chord": "E",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Que los ángeles tocan",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 5
+        },
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "¿Qué nuevas me traéis?",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 6
+        },
+        {
+          "chord": "E",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "  Recogido tu rebaño",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "¿A dónde vas, pastorcito?",
+      "chords": [
+        {
+          "chord": "F#",
+          "position": 7
+        },
+        {
+          "chord": "B",
+          "position": 15
+        },
+        {
+          "chord": "E",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy a llevar al portal",
+      "chords": []
+    },
+    {
+      "lyrics": "Requesón, manteca y vino",
+      "chords": [
+        {
+          "chord": "F#",
+          "position": 6
+        },
+        {
+          "chord": "B",
+          "position": 14
+        },
+        {
+          "chord": "E",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Belén, campanas de Belén",
+      "chords": [
+        {
+          "chord": "E",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 11
+        },
+        {
+          "chord": "E",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Que los ángeles tocan",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 5
+        },
+        {
+          "chord": "E",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "¿Qué nuevas me traéis?",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 6
+        },
+        {
+          "chord": "E",
+          "position": 18
+        }
+      ]
+    }
+  ]
+}

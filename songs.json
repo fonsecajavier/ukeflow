@@ -80,6 +80,7 @@
     { "path": "songs/obsesion.json", "title": "Obsesión", "artist": "Peter Manjarrés" },
     { "path": "songs/feliz-navidad.json", "title": "Feliz Navidad", "artist": "José Feliciano" },
     { "path": "songs/burrito-sabanero.json", "title": "Burrito Sabanero", "artist": "Villancicos Populares" },
-    { "path": "songs/noche-de-paz.json", "title": "Noche de paz (versión difícil)", "artist": "Villancicos Populares" }
+    { "path": "songs/noche-de-paz.json", "title": "Noche de paz (versión difícil)", "artist": "Villancicos Populares" },
+    { "path": "songs/campanas-sobre-campanas.json", "title": "Campanas sobre campanas", "artist": "Villancicos Populares" }
   ]
 }
