@@ -1,0 +1,371 @@
+{
+  "title": "El tamborilero",
+  "artist": "Villancicos Populares",
+  "key": "G",
+  "spotify": "https://open.spotify.com/track/5c6fAc9KF1iHIZtz5PbxwW",
+  "lines": [
+    {
+      "section": "Verse 1"
+    },
+    {
+      "lyrics": "El camino que lleva a Belén,",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C",
+          "position": 22
+        },
+        {
+          "chord": "G",
+          "position": 25
+        }
+      ]
+    },
+    {
+      "lyrics": "baja hasta el valle que la nieve cubrió,",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 33
+        },
+        {
+          "chord": "G",
+          "position": 37
+        }
+      ]
+    },
+    {
+      "lyrics": "los pastorcillos quieren ver a su rey,",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 10
+        },
+        {
+          "chord": "G",
+          "position": 30
+        },
+        {
+          "chord": "D",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "le traen regalos en su humilde zurrón,",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "G7",
+          "position": 25
+        },
+        {
+          "chord": "C",
+          "position": 34
+        }
+      ]
+    },
+    {
+      "lyrics": "ropopompom, ropopompom, pom",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 8
+        },
+        {
+          "chord": "D",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Ha nacido en un portal de Belén, el niño Dios",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C",
+          "position": 26
+        },
+        {
+          "chord": "G",
+          "position": 29
+        },
+        {
+          "chord": "D",
+          "position": 32
+        },
+        {
+          "chord": "G",
+          "position": 42
+        },
+        {
+          "chord": "C",
+          "position": 46
+        },
+        {
+          "chord": "G",
+          "position": 48
+        },
+        {
+          "chord": "D",
+          "position": 50
+        },
+        {
+          "chord": "G",
+          "position": 52
+        }
+      ]
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "lyrics": "Yo quisiera poner a tus pies,",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C",
+          "position": 20
+        },
+        {
+          "chord": "G",
+          "position": 25
+        }
+      ]
+    },
+    {
+      "lyrics": "algún presente que te agrade señor,",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 29
+        },
+        {
+          "chord": "G",
+          "position": 32
+        }
+      ]
+    },
+    {
+      "lyrics": "mas tu ya sabes que soy pobre también,",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 11
+        },
+        {
+          "chord": "G",
+          "position": 30
+        },
+        {
+          "chord": "D",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "y no poseo mas que un viejo tambor,",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 8
+        },
+        {
+          "chord": "G7",
+          "position": 22
+        },
+        {
+          "chord": "C",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "ropopompom, ropopompom, pom",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 8
+        },
+        {
+          "chord": "D",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "En tu honor frente al portal tocaré,   con mi tambor",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C",
+          "position": 31
+        },
+        {
+          "chord": "G",
+          "position": 34
+        },
+        {
+          "chord": "D",
+          "position": 37
+        },
+        {
+          "chord": "G",
+          "position": 50
+        },
+        {
+          "chord": "C",
+          "position": 54
+        },
+        {
+          "chord": "G",
+          "position": 56
+        },
+        {
+          "chord": "D",
+          "position": 58
+        },
+        {
+          "chord": "G",
+          "position": 60
+        }
+      ]
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "lyrics": "El camino que lleva a Belén,",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C",
+          "position": 22
+        },
+        {
+          "chord": "G",
+          "position": 25
+        }
+      ]
+    },
+    {
+      "lyrics": "yo voy marcando con mi viejo tambor,",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 29
+        },
+        {
+          "chord": "G",
+          "position": 33
+        }
+      ]
+    },
+    {
+      "lyrics": "nada hay mejor que te pueda ofrecer,",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 12
+        },
+        {
+          "chord": "G",
+          "position": 29
+        },
+        {
+          "chord": "D",
+          "position": 33
+        }
+      ]
+    },
+    {
+      "lyrics": "su ronco acento es un canto de amor,",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "G7",
+          "position": 23
+        },
+        {
+          "chord": "C",
+          "position": 32
+        }
+      ]
+    },
+    {
+      "lyrics": "ropopompom, ropopompom, pom",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 8
+        },
+        {
+          "chord": "D",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Cuando Dios me oyó tocando ante él,  me sonrió",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "C",
+          "position": 28
+        },
+        {
+          "chord": "G",
+          "position": 32
+        },
+        {
+          "chord": "D",
+          "position": 35
+        },
+        {
+          "chord": "G",
+          "position": 45
+        },
+        {
+          "chord": "C",
+          "position": 49
+        },
+        {
+          "chord": "G",
+          "position": 51
+        },
+        {
+          "chord": "D",
+          "position": 53
+        },
+        {
+          "chord": "G",
+          "position": 55
+        }
+      ]
+    }
+  ]
+}
