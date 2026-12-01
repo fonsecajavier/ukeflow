@@ -1076,7 +1076,8 @@ ukeflow/
     ├── fabula-ancestral.json          # Rocío Banquells y Manuel Mijares - La bella y la bestia, versión fácil (D)
     ├── fabula-ancestral-norma-herrera.json # Norma Herrera - La bella y la bestia, film version (F, modulates to D, G and E)
     ├── obsesion.json                  # Peter Manjarrés (D#, transposed up from D)
-    └── feliz-navidad.json             # José Feliciano (D)
+    ├── feliz-navidad.json             # José Feliciano (D)
+    └── burrito-sabanero.json          # Villancicos Populares (G)
 ```
 
 ### JavaScript Module Organization

@@ -1,0 +1,1105 @@
+{
+  "title": "Burrito Sabanero",
+  "artist": "Villancicos Populares",
+  "key": "G",
+  "spotify": "https://open.spotify.com/track/6uvETCYD5Vlcc50dA2x3F8",
+  "lines": [
+    {
+      "section": "Intro"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 3
+        },
+        {
+          "chord": "D7",
+          "position": 6
+        },
+        {
+          "chord": "G",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 3
+        },
+        {
+          "chord": "D7",
+          "position": 6
+        },
+        {
+          "chord": "G",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Con mi burrito sabanero",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "C",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Con mi burrito sabanero",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "El lucerito mañanero",
+      "chords": [
+        {
+          "chord": "G7",
+          "position": 8
+        },
+        {
+          "chord": "C",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Ilumina mi sendero",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 4
+        },
+        {
+          "chord": "G",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "El lucerito mañanero",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Ilumina mi sendero",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 4
+        },
+        {
+          "chord": "G",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Third Part"
+    },
+    {
+      "lyrics": "Con mi cuatrico voy cantando",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Mi burrito va trotando",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Con mi cuatrico voy cantando",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Mi burrito va trotando",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Bridge"
+    },
+    {
+      "lyrics": "Tuki tuki tuki tuki",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Tuki tuki tuki ta",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Apúrate, mi burrito",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 4
+        },
+        {
+          "chord": "D",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Que ya vamos a llegar",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 8
+        },
+        {
+          "chord": "D",
+          "position": 19
+        }
+      ]
+    },
+    {
+      "lyrics": "Tuki tuki tuki tuki",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Tuki tuki tuki ta",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Apúrate, mi burrito",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 4
+        },
+        {
+          "chord": "G",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Vamos a ver a Jesús",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 6
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Con mi burrito sabanero",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "C",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Con mi burrito sabanero",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "El lucerito mañanero",
+      "chords": [
+        {
+          "chord": "G7",
+          "position": 8
+        },
+        {
+          "chord": "C",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Ilumina mi sendero",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 4
+        },
+        {
+          "chord": "G",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "El lucerito mañanero",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Ilumina mi sendero",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 4
+        },
+        {
+          "chord": "G",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Third Part"
+    },
+    {
+      "lyrics": "Con mi cuatrico voy cantando",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Mi burrito va trotando",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Con mi cuatrico voy cantando",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Mi burrito va trotando",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Bridge"
+    },
+    {
+      "lyrics": "Tuki tuki tuki tuki",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Tuki tuki tuki ta",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Apúrate, mi burrito",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 4
+        },
+        {
+          "chord": "D",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Que ya vamos a llegar",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 8
+        },
+        {
+          "chord": "D",
+          "position": 19
+        }
+      ]
+    },
+    {
+      "lyrics": "Tuki tuki tuki tuki",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Tuki tuki tuki ta",
+      "chords": [
+        {
+          "chord": "B",
+          "position": 1
+        },
+        {
+          "chord": "Em",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Apúrate, mi burrito",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 4
+        },
+        {
+          "chord": "G",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Vamos a ver a Jesús",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 6
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Con mi burrito sabanero",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "C",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Con mi burrito sabanero",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Si me ven, si me ven",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Voy camino de Belén",
+      "chords": [
+        {
+          "chord": "D7",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    }
+  ]
+}
