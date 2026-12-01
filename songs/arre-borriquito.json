@@ -1,0 +1,888 @@
+{
+  "title": "Arre borriquito",
+  "artist": "Villancicos Populares",
+  "key": "C",
+  "spotify": "https://open.spotify.com/track/4PJFTiRkVSxugqKHC1esLq",
+  "lines": [
+    {
+      "section": "Intro"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "Bbmaj7",
+          "position": 3
+        },
+        {
+          "chord": "Am7",
+          "position": 10
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 14
+        },
+        {
+          "chord": "C/G",
+          "position": 21
+        },
+        {
+          "chord": "G",
+          "position": 26
+        },
+        {
+          "chord": "C",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "Bbmaj7",
+          "position": 3
+        },
+        {
+          "chord": "Am7",
+          "position": 10
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 14
+        },
+        {
+          "chord": "C/G",
+          "position": 21
+        },
+        {
+          "chord": "G",
+          "position": 26
+        },
+        {
+          "chord": "C",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Tengo puesto un nacimiento",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "lyrics": "En un rincón de mi casa",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 10
+        },
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Con pastores y pastoras",
+      "chords": []
+    },
+    {
+      "lyrics": "Y un palacio en la montaña",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 6
+        },
+        {
+          "chord": "D",
+          "position": 17
+        },
+        {
+          "chord": "G",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "Ahí vive el rey herodes",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 13
+        },
+        {
+          "chord": "G",
+          "position": 19
+        }
+      ]
+    },
+    {
+      "lyrics": "Ahí viven sus soldados",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Todos están esperando",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 9
+        },
+        {
+          "chord": "G",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Que lleguen los reyes magos",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        },
+        {
+          "chord": "G",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Arre borriquito,  arre burro arre",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "Anda más deprisa que llegamos tarde",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 13
+        },
+        {
+          "chord": "C",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito  vamos a Belén",
+      "chords": [
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Que mañana es fiesta y al otro también",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 2
+        },
+        {
+          "chord": "G",
+          "position": 16
+        },
+        {
+          "chord": "C",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito,  arre burro arre",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "Anda más deprisa que llegamos tarde",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 13
+        },
+        {
+          "chord": "C",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito  vamos a Belén",
+      "chords": [
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Que mañana es fiesta y al otro también",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 2
+        },
+        {
+          "chord": "G",
+          "position": 16
+        },
+        {
+          "chord": "C",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "En el cielo hay una Estrella",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "lyrics": "Que a los Reyes Magos guía",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 11
+        },
+        {
+          "chord": "G",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Hacia Belén para ver",
+      "chords": []
+    },
+    {
+      "lyrics": "A Dios hijo de María",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 8
+        },
+        {
+          "chord": "D",
+          "position": 13
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Cuando pasan los monarcas",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 8
+        },
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Sale la gente al camino",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 6
+        },
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Y alegres se van con ellos",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "lyrics": "Para ver al tierno Niño",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 6
+        },
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Arre borriquito,  arre burro arre",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "Anda más deprisa que llegamos tarde",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 13
+        },
+        {
+          "chord": "C",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito  vamos a Belén",
+      "chords": [
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Que mañana es fiesta y al otro también",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 2
+        },
+        {
+          "chord": "G",
+          "position": 16
+        },
+        {
+          "chord": "C",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito,  arre burro arre",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "Anda más deprisa que llegamos tarde",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 13
+        },
+        {
+          "chord": "C",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito  vamos a Belén",
+      "chords": [
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Que mañana es fiesta y al otro también",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 2
+        },
+        {
+          "chord": "G",
+          "position": 16
+        },
+        {
+          "chord": "C",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "section": "Third Part"
+    },
+    {
+      "lyrics": "Hacia el portal de Belén",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "Se dirige un pastorcito",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 4
+        },
+        {
+          "chord": "D",
+          "position": 14
+        },
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Cantando de esta manera",
+      "chords": []
+    },
+    {
+      "lyrics": "Para alegrar el camino",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 7
+        },
+        {
+          "chord": "D",
+          "position": 13
+        },
+        {
+          "chord": "G",
+          "position": 19
+        }
+      ]
+    },
+    {
+      "lyrics": "Ha nacido el niño Dios",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 6
+        },
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "En un portal miserable",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 7
+        },
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Para enseñarle a los hombres",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 8
+        },
+        {
+          "chord": "G",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "La humildad de su linaje",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        },
+        {
+          "chord": "G",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Arre borriquito,  arre burro arre",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        },
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "Anda más deprisa que llegamos tarde",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 13
+        },
+        {
+          "chord": "C",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito  vamos a Belén",
+      "chords": [
+        {
+          "chord": "Bbmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Am7",
+          "position": 19
+        },
+        {
+          "chord": "Fm/Ab",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Que mañana es fiesta y al otro también",
+      "chords": [
+        {
+          "chord": "C/G",
+          "position": 2
+        },
+        {
+          "chord": "G",
+          "position": 16
+        },
+        {
+          "chord": "C",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito, arre burro arre",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "Cmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Bm7",
+          "position": 18
+        },
+        {
+          "chord": "Gm/Bb",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Anda más deprisa que llegamos tarde",
+      "chords": [
+        {
+          "chord": "D/A",
+          "position": 0
+        },
+        {
+          "chord": "A",
+          "position": 13
+        },
+        {
+          "chord": "D",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito vamos a Belén",
+      "chords": [
+        {
+          "chord": "Cmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Bm7",
+          "position": 18
+        },
+        {
+          "chord": "Gm/Bb",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "lyrics": "Que mañana es fiesta y al otro también",
+      "chords": [
+        {
+          "chord": "D/A",
+          "position": 2
+        },
+        {
+          "chord": "A",
+          "position": 16
+        },
+        {
+          "chord": "D",
+          "position": 36
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito, arre burro arre",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "Cmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Bm7",
+          "position": 18
+        },
+        {
+          "chord": "Gm/Bb",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Anda más deprisa que llegamos tarde",
+      "chords": [
+        {
+          "chord": "D/A",
+          "position": 0
+        },
+        {
+          "chord": "A",
+          "position": 13
+        },
+        {
+          "chord": "D",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Arre borriquito vamos a Belén",
+      "chords": [
+        {
+          "chord": "Cmaj7",
+          "position": 12
+        },
+        {
+          "chord": "Bm7",
+          "position": 18
+        },
+        {
+          "chord": "Gm/Bb",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "lyrics": "Que mañana es fiesta y al otro también",
+      "chords": [
+        {
+          "chord": "D/A",
+          "position": 2
+        },
+        {
+          "chord": "A",
+          "position": 16
+        },
+        {
+          "chord": "D",
+          "position": 36
+        }
+      ]
+    }
+  ]
+}

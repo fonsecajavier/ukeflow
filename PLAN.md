@@ -1081,7 +1081,8 @@ ukeflow/
     ├── noche-de-paz.json              # Villancicos Populares - versión difícil, jazz reharmonisation (A, modulates to Bb)
     ├── campanas-sobre-campanas.json   # Villancicos Populares (E)
     ├── el-tamborilero.json            # Villancicos Populares (G)
-    └── los-peces-en-el-rio.json       # Villancicos Populares (Gm)
+    ├── los-peces-en-el-rio.json       # Villancicos Populares (Gm)
+    └── arre-borriquito.json           # Villancicos Populares (C; verses in G, final choruses modulate to D)
 ```
 
 ### JavaScript Module Organization
