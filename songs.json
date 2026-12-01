@@ -82,6 +82,7 @@
     { "path": "songs/burrito-sabanero.json", "title": "Burrito Sabanero", "artist": "Villancicos Populares" },
     { "path": "songs/noche-de-paz.json", "title": "Noche de paz (versión difícil)", "artist": "Villancicos Populares" },
     { "path": "songs/campanas-sobre-campanas.json", "title": "Campanas sobre campanas", "artist": "Villancicos Populares" },
-    { "path": "songs/el-tamborilero.json", "title": "El tamborilero", "artist": "Villancicos Populares" }
+    { "path": "songs/el-tamborilero.json", "title": "El tamborilero", "artist": "Villancicos Populares" },
+    { "path": "songs/los-peces-en-el-rio.json", "title": "Los peces en el río", "artist": "Villancicos Populares" }
   ]
 }

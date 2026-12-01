@@ -659,6 +659,14 @@ const CHORDS = {
         barre: null,
         baseFret: 1
     },
+    // Minor-major 7th (written "Gm7M" in Brazilian-style charts)
+    'Gmmaj7': {
+        name: 'Gmmaj7',
+        frets: [0, 2, 2, 1],      // G D F# Bb
+        fingers: [0, 2, 3, 1],
+        barre: null,
+        baseFret: 1
+    },
     'Bbm7': {
         name: 'Bbm7',
         frets: [1, 1, 1, 1],
@@ -861,9 +869,9 @@ const CHORDS = {
     // Minor 7 flat 5 (Half-Diminished) Chords
     'Am7b5': {
         name: 'Am7b5',
-        frets: [2, 0, 0, 0],
-        fingers: [1, 0, 0, 0],
-        barre: null,
+        frets: [2, 3, 3, 3],      // A Eb G C
+        fingers: [1, 3, 3, 3],
+        barre: { fret: 3, fromString: 1, toString: 3 },
         baseFret: 1
     },
     'A#m7b5': {
