@@ -1077,7 +1077,8 @@ ukeflow/
     ├── fabula-ancestral-norma-herrera.json # Norma Herrera - La bella y la bestia, film version (F, modulates to D, G and E)
     ├── obsesion.json                  # Peter Manjarrés (D#, transposed up from D)
     ├── feliz-navidad.json             # José Feliciano (D)
-    └── burrito-sabanero.json          # Villancicos Populares (G)
+    ├── burrito-sabanero.json          # Villancicos Populares (G)
+    └── noche-de-paz.json              # Villancicos Populares - versión difícil, jazz reharmonisation (A, modulates to Bb)
 ```
 
 ### JavaScript Module Organization

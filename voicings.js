@@ -126,6 +126,7 @@ const CHORD_TYPES = {
     'm7b5':   { intervals: [0, 3, 6, 10],        optional: [],     characteristic: [3, 6] },
     '7sus4':  { intervals: [0, 5, 7, 10],        optional: [7],    characteristic: [5, 10] },
     '7sus':   { intervals: [0, 5, 7, 10],        optional: [7],    characteristic: [5, 10] },
+    '9sus4':  { intervals: [0, 2, 5, 7, 10],     optional: [7],    characteristic: [5, 10] },
     'add9':   { intervals: [0, 2, 4, 7],         optional: [7],    characteristic: [4] },
     'add2':   { intervals: [0, 2, 4, 7],         optional: [7],    characteristic: [4] },
     '9':      { intervals: [0, 2, 4, 7, 10],     optional: [7],    characteristic: [4, 10] },

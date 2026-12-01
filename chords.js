@@ -1566,6 +1566,22 @@ const CHORDS = {
         barre: null,
         baseFret: 1
     },
+    // 9sus4 = root, 4, b7, 9 (the 5th is dropped; four strings, five notes).
+    // Written "E4(7/9)" in Brazilian-style charts.
+    'E9sus4': {
+        name: 'E9sus4',
+        frets: [2, 4, 2, 5],      // A E F# D
+        fingers: [1, 3, 1, 4],
+        barre: { fret: 2, fromString: 0, toString: 3 },
+        baseFret: 1
+    },
+    'F9sus4': {
+        name: 'F9sus4',
+        frets: [0, 3, 1, 1],      // G Eb F Bb
+        fingers: [0, 3, 1, 1],
+        barre: { fret: 1, fromString: 2, toString: 3 },
+        baseFret: 1
+    },
     'Esus2': {
         name: 'Esus2',
         frets: [4, 4, 2, 2],

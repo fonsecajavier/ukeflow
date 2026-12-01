@@ -1,0 +1,481 @@
+{
+  "title": "Noche de paz (versión difícil)",
+  "artist": "Villancicos Populares",
+  "key": "A",
+  "spotify": "https://open.spotify.com/track/45f3AIqqnAhf6EDiFbYFcJ",
+  "lines": [
+    {
+      "section": "Intro"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "Bm",
+          "position": 0
+        },
+        {
+          "chord": "E/B",
+          "position": 4
+        },
+        {
+          "chord": "F#m",
+          "position": 10
+        },
+        {
+          "chord": "Faug",
+          "position": 15
+        },
+        {
+          "chord": "A/E",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "D#m7b5",
+          "position": 0
+        },
+        {
+          "chord": "E9sus4",
+          "position": 11
+        },
+        {
+          "chord": "D#m7b5",
+          "position": 20
+        },
+        {
+          "chord": "A",
+          "position": 30
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "E/B",
+          "position": 0
+        },
+        {
+          "chord": "E7",
+          "position": 5
+        },
+        {
+          "chord": "F9",
+          "position": 9
+        },
+        {
+          "chord": "E9",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Noche de paz, noche de amor",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "Todo duerme en derredor",
+      "chords": [
+        {
+          "chord": "E/B",
+          "position": 1
+        },
+        {
+          "chord": "A",
+          "position": 16
+        },
+        {
+          "chord": "A",
+          "position": 21
+        },
+        {
+          "chord": "Bm",
+          "position": 24
+        },
+        {
+          "chord": "A/C#",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Entre los astros que esparcen su luz",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "A/C#",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Bella anunciando al niño Jesús",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        },
+        {
+          "chord": "D#dim",
+          "position": 17
+        },
+        {
+          "chord": "A/E",
+          "position": 23
+        },
+        {
+          "chord": "F#sus4",
+          "position": 28
+        },
+        {
+          "chord": "F#",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "Brilla la estrella    de  paz",
+      "chords": [
+        {
+          "chord": "Bm7",
+          "position": 2
+        },
+        {
+          "chord": "E9sus4",
+          "position": 14
+        },
+        {
+          "chord": "Fdim",
+          "position": 23
+        },
+        {
+          "chord": "F#m",
+          "position": 28
+        },
+        {
+          "chord": "B/D#",
+          "position": 32
+        }
+      ]
+    },
+    {
+      "lyrics": "Brilla la estrella de amor",
+      "chords": [
+        {
+          "chord": "A/E",
+          "position": 2
+        },
+        {
+          "chord": "E",
+          "position": 14
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "Noche de paz, noche de luz",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "Ha nacido Jesús",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 13
+        },
+        {
+          "chord": "Bm",
+          "position": 16
+        },
+        {
+          "chord": "A/C#",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Pastorcillos que oíd anunciar",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        },
+        {
+          "chord": "A/C#",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "No temáis cuando",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        },
+        {
+          "chord": "D#dim",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "lyrics": "Entréis a adorar",
+      "chords": [
+        {
+          "chord": "A/E",
+          "position": 4
+        },
+        {
+          "chord": "F#sus4",
+          "position": 14
+        },
+        {
+          "chord": "E/G#",
+          "position": 21
+        },
+        {
+          "chord": "F#/A#",
+          "position": 26
+        }
+      ]
+    },
+    {
+      "lyrics": "Que ha nacido el",
+      "chords": [
+        {
+          "chord": "Bm7",
+          "position": 2
+        },
+        {
+          "chord": "E9sus4",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "lyrics": "A___mor",
+      "chords": [
+        {
+          "chord": "Fdim",
+          "position": 0
+        },
+        {
+          "chord": "F#m",
+          "position": 5
+        },
+        {
+          "chord": "Faug",
+          "position": 10
+        },
+        {
+          "chord": "A/E",
+          "position": 15
+        },
+        {
+          "chord": "D#m7b5",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Que ha nacido el amor",
+      "chords": [
+        {
+          "chord": "A/E",
+          "position": 2
+        },
+        {
+          "chord": "E7",
+          "position": 10
+        },
+        {
+          "chord": "A",
+          "position": 19
+        },
+        {
+          "chord": "C#",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "Bb",
+          "position": 2
+        },
+        {
+          "chord": "F/Bb",
+          "position": 6
+        },
+        {
+          "chord": "Bb",
+          "position": 12
+        },
+        {
+          "chord": "Cm",
+          "position": 16
+        },
+        {
+          "chord": "Bb/D",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "section": "Ending"
+    },
+    {
+      "lyrics": "Desde el pesebre del niño Jesús",
+      "chords": [
+        {
+          "chord": "Eb",
+          "position": 1
+        },
+        {
+          "chord": "Bb/D",
+          "position": 22
+        },
+        {
+          "chord": "Bb",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "lyrics": "La Tierra entera",
+      "chords": [
+        {
+          "chord": "Eb",
+          "position": 1
+        },
+        {
+          "chord": "Edim",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "Se llena de luz",
+      "chords": [
+        {
+          "chord": "Bb/F",
+          "position": 5
+        },
+        {
+          "chord": "Gm",
+          "position": 13
+        },
+        {
+          "chord": "F/A",
+          "position": 17
+        },
+        {
+          "chord": "G/B",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "lyrics": "Porque ha nacido",
+      "chords": [
+        {
+          "chord": "Cm7",
+          "position": 1
+        },
+        {
+          "chord": "F9sus4",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "Je____sús",
+      "chords": [
+        {
+          "chord": "F#dim",
+          "position": 1
+        },
+        {
+          "chord": "Gm",
+          "position": 7
+        },
+        {
+          "chord": "F#aug",
+          "position": 11
+        },
+        {
+          "chord": "Bb/F",
+          "position": 17
+        },
+        {
+          "chord": "C/E",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Entre canciones de amor",
+      "chords": [
+        {
+          "chord": "Bb",
+          "position": 0
+        },
+        {
+          "chord": "F9sus4",
+          "position": 10
+        },
+        {
+          "chord": "Bb",
+          "position": 21
+        },
+        {
+          "chord": "Ebm/Bb",
+          "position": 25
+        },
+        {
+          "chord": "Bb",
+          "position": 33
+        }
+      ]
+    }
+  ]
+}
