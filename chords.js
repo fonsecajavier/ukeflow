@@ -946,23 +946,23 @@ const CHORDS = {
     },
     'Fm7b5': {
         name: 'Fm7b5',
-        frets: [1, 3, 0, 3],
-        fingers: [1, 2, 0, 3],
-        barre: null,
+        frets: [1, 3, 1, 2],      // Ab Eb F B
+        fingers: [1, 3, 1, 2],
+        barre: { fret: 1, fromString: 0, toString: 2 },
         baseFret: 1
     },
     'F#m7b5': {
         name: 'F#m7b5',
-        frets: [2, 4, 1, 4],
-        fingers: [2, 3, 1, 4],
-        barre: null,
+        frets: [2, 4, 2, 3],      // A E F# C
+        fingers: [1, 3, 1, 2],
+        barre: { fret: 2, fromString: 0, toString: 2 },
         baseFret: 1
     },
     'Gbm7b5': {
         name: 'Gbm7b5',
-        frets: [2, 4, 1, 4],
-        fingers: [2, 3, 1, 4],
-        barre: null,
+        frets: [2, 4, 2, 3],      // A E Gb C
+        fingers: [1, 3, 1, 2],
+        barre: { fret: 2, fromString: 0, toString: 2 },
         baseFret: 1
     },
     'Gm7b5': {
