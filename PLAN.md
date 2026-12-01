@@ -1082,7 +1082,8 @@ ukeflow/
     ├── campanas-sobre-campanas.json   # Villancicos Populares (E)
     ├── el-tamborilero.json            # Villancicos Populares (G)
     ├── los-peces-en-el-rio.json       # Villancicos Populares (Gm)
-    └── arre-borriquito.json           # Villancicos Populares (C; verses in G, final choruses modulate to D)
+    ├── arre-borriquito.json           # Villancicos Populares (C; verses in G, final choruses modulate to D)
+    └── hoy-es-navidad.json            # Villancicos Populares (D)
 ```
 
 ### JavaScript Module Organization

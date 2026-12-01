@@ -1,0 +1,371 @@
+{
+  "title": "Hoy es navidad",
+  "artist": "Villancicos Populares",
+  "key": "D",
+  "spotify": "https://open.spotify.com/track/5m7mHAKUMJ26kibjnwqbNr",
+  "lines": [
+    {
+      "section": "Intro"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 6
+        },
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Campanas por doquier",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "lyrics": "Resuenan sin cesar",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Proclaman con placer",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Que hoy es Navidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Los niños ya aquí están",
+      "chords": []
+    },
+    {
+      "lyrics": "No dejan de cantar",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "De este día de amor",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "Y buena voluntad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Navidad, navidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "Hoy es navidad",
+      "chords": []
+    },
+    {
+      "lyrics": "Es un día de alegría",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Navidad, navidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "Hoy es navidad",
+      "chords": []
+    },
+    {
+      "lyrics": "Es un día de alegría",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 2
+        },
+        {
+          "chord": "A",
+          "position": 5
+        },
+        {
+          "chord": "D",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "El niño de Belén",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "lyrics": "Nos trae la salvación",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 19
+        }
+      ]
+    },
+    {
+      "lyrics": "Con júbilo sin par",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "lyrics": "Se entona la canción",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Yo te amo, mi Jesús",
+      "chords": []
+    },
+    {
+      "lyrics": "Tus glorias cantaré",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "En este día tan feliz",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "lyrics": "Me regocijaré",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 4
+        },
+        {
+          "chord": "D",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "Navidad, navidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "Hoy es navidad",
+      "chords": []
+    },
+    {
+      "lyrics": "Es un día de alegría",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Navidad, navidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "Hoy es navidad",
+      "chords": []
+    },
+    {
+      "lyrics": "Es un día de alegría",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "A7",
+          "position": 0
+        },
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "section": "Ending"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 6
+        },
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    }
+  ]
+}
