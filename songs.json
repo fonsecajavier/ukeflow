@@ -77,6 +77,7 @@
     { "path": "songs/colgando-en-tus-manos.json", "title": "Colgando en tus manos", "artist": "Carlos Baute ft. Marta Sánchez" },
     { "path": "songs/fabula-ancestral.json", "title": "Fábula ancestral (versión fácil)", "artist": "Rocío Banquells y Manuel Mijares (La bella y la bestia)" },
     { "path": "songs/fabula-ancestral-norma-herrera.json", "title": "Fábula Ancestral", "artist": "Norma Herrera (La bella y la bestia)" },
-    { "path": "songs/obsesion.json", "title": "Obsesión", "artist": "Peter Manjarrés" }
+    { "path": "songs/obsesion.json", "title": "Obsesión", "artist": "Peter Manjarrés" },
+    { "path": "songs/feliz-navidad.json", "title": "Feliz Navidad", "artist": "José Feliciano" }
   ]
 }

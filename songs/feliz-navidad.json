@@ -1,0 +1,635 @@
+{
+  "title": "Feliz Navidad",
+  "artist": "José Feliciano",
+  "key": "D",
+  "spotify": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
+  "lines": [
+    {
+      "section": "Intro"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 6
+        },
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 0
+        },
+        {
+          "chord": "G",
+          "position": 3
+        },
+        {
+          "chord": "A",
+          "position": 6
+        },
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Feliz Navidad,   feliz Navidad",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 15
+        },
+        {
+          "chord": "D",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad, prospero año",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad,   feliz Navidad",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 15
+        },
+        {
+          "chord": "D",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad, Prospero año",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        },
+        {
+          "chord": "A",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 20
+        },
+        {
+          "chord": "Bm",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "From the bottom of my heart",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 10
+        },
+        {
+          "chord": "D",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        },
+        {
+          "chord": "A",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 20
+        },
+        {
+          "chord": "Bm",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "From the bottom of my heart",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 10
+        },
+        {
+          "chord": "D",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Feliz Navidad,   feliz Navidad",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 15
+        },
+        {
+          "chord": "D",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad, prospero año",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad,   feliz Navidad",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 15
+        },
+        {
+          "chord": "D",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad, prospero año",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        },
+        {
+          "chord": "A",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 20
+        },
+        {
+          "chord": "Bm",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "From the bottom of my heart",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 10
+        },
+        {
+          "chord": "D",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        },
+        {
+          "chord": "A",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 20
+        },
+        {
+          "chord": "Bm",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "From the bottom of my heart",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 10
+        },
+        {
+          "chord": "D",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Feliz Navidad,   feliz Navidad",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 15
+        },
+        {
+          "chord": "D",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad, prospero año",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad,   feliz Navidad",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 15
+        },
+        {
+          "chord": "D",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad, prospero año",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        },
+        {
+          "chord": "A",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 20
+        },
+        {
+          "chord": "Bm",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "From the bottom of my heart",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 10
+        },
+        {
+          "chord": "D",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        },
+        {
+          "chord": "A",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 20
+        },
+        {
+          "chord": "Bm",
+          "position": 35
+        }
+      ]
+    },
+    {
+      "lyrics": "I wanna wish you a merry Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "From the bottom of my heart",
+      "chords": [
+        {
+          "chord": "A",
+          "position": 10
+        },
+        {
+          "chord": "D",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "Feliz Navidad,   feliz Navidad",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 15
+        },
+        {
+          "chord": "D",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "lyrics": "Feliz Navidad, prospero año",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 11
+        },
+        {
+          "chord": "A",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Y felicidad",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 9
+        }
+      ]
+    }
+  ]
+}
