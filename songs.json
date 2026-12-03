@@ -85,6 +85,7 @@
     { "path": "songs/el-tamborilero.json", "title": "El tamborilero", "artist": "Villancicos Populares" },
     { "path": "songs/los-peces-en-el-rio.json", "title": "Los peces en el río", "artist": "Villancicos Populares" },
     { "path": "songs/arre-borriquito.json", "title": "Arre borriquito", "artist": "Villancicos Populares" },
-    { "path": "songs/hoy-es-navidad.json", "title": "Hoy es navidad", "artist": "Villancicos Populares" }
+    { "path": "songs/hoy-es-navidad.json", "title": "Hoy es navidad", "artist": "Villancicos Populares" },
+    { "path": "songs/all-i-want-for-christmas-is-you.json", "title": "All I Want for Christmas Is You", "artist": "Mariah Carey" }
   ]
 }

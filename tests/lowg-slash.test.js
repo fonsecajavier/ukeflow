@@ -73,7 +73,7 @@ section('Low-G is a genuine improvement, and high-G is untouched');
 
 // Every slash chord that appears in the library or in any song.
 const ALL = ['A/G#','C#m/B','C#/F','Eb/G','F/A','B/D#','Ab/D','F#/A#',
-             'D/F#','G/B','Am/G','G/F#','G/D','Db/Eb','E/D#'];
+             'D/F#','G/B','Am/G','G/F#','G/D','Db/Eb','E/D#','Cm/Eb'];
 
 function bassCorrect(sym) {
     const r = C.resolveChord(sym);

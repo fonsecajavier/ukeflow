@@ -354,8 +354,8 @@ On a re-entrant GCEA ukulele the bass note often can't physically sit below the 
 
 **Low-G changes this more than any other feature.** The G string goes from G4
 (second-highest, so it can never be the bass) to G3 (the lowest note on the
-instrument). Measured across the 15 slash chords used in the library and songs,
-the named bass is actually the lowest note in **4/15 on high-G but 14/15 on
+instrument). Measured across the 16 slash chords used in the library and songs,
+the named bass is actually the lowest note in **5/16 on high-G but 15/16 on
 low-G**. `LOW_G_CHORDS` in `chords.js` holds the shapes that differ, and
 `resolveChord()` returns them only while the low-G tuning is active. Things to
 preserve:

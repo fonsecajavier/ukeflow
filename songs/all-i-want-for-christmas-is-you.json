@@ -1,0 +1,703 @@
+{
+  "title": "All I Want for Christmas Is You",
+  "artist": "Mariah Carey",
+  "key": "G",
+  "spotify": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+  "lines": [
+    {
+      "section": "Intro"
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "G/B",
+          "position": 3
+        },
+        {
+          "chord": "C",
+          "position": 8
+        },
+        {
+          "chord": "D",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "section": "First Part"
+    },
+    {
+      "lyrics": "I don't want a lot for Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "    There is just one thing I need",
+      "chords": [
+        {
+          "chord": "G/B",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "  I don't care about the presents",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Underneath the Christmas tree",
+      "chords": [
+        {
+          "chord": "Cm/Eb",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "I just want you for my own",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "B7",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "More than you could ever know",
+      "chords": [
+        {
+          "chord": "Em",
+          "position": 1
+        },
+        {
+          "chord": "Cm/Eb",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "lyrics": "    Make my wish come true",
+      "chords": [
+        {
+          "chord": "G/D",
+          "position": 0
+        },
+        {
+          "chord": "E7",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "All I want for Christmas",
+      "chords": [
+        {
+          "chord": "Am",
+          "position": 0
+        },
+        {
+          "chord": "Cm6",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Is you",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 5
+        },
+        {
+          "chord": "Em",
+          "position": 8
+        },
+        {
+          "chord": "Am",
+          "position": 12
+        },
+        {
+          "chord": "D",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "section": "Second Part"
+    },
+    {
+      "lyrics": "I don't want a lot for Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "There is just one thing I need",
+      "chords": []
+    },
+    {
+      "lyrics": "I don't care about the presents",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Underneath the Christmas tree",
+      "chords": [
+        {
+          "chord": "Cm/Eb",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "I don't need to hang my stocking",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "There upon the fireplace",
+      "chords": []
+    },
+    {
+      "lyrics": "  Santa Claus won't make me happy",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "With a toy on Christmas Day",
+      "chords": [
+        {
+          "chord": "Cm/Eb",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "I just want you for my own",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "B7",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "More than you could ever know",
+      "chords": [
+        {
+          "chord": "Em",
+          "position": 1
+        },
+        {
+          "chord": "Cm/Eb",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "    Make my wish come true",
+      "chords": [
+        {
+          "chord": "G/D",
+          "position": 0
+        },
+        {
+          "chord": "E7",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "All I want for Christmas",
+      "chords": [
+        {
+          "chord": "Am",
+          "position": 0
+        },
+        {
+          "chord": "Cm6",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "lyrics": "Is you",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 4
+        },
+        {
+          "chord": "Em",
+          "position": 7
+        },
+        {
+          "chord": "Am",
+          "position": 11
+        },
+        {
+          "chord": "D",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "section": "Third Part"
+    },
+    {
+      "lyrics": "I won't ask for much this Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "I won't even wish for snow",
+      "chords": []
+    },
+    {
+      "lyrics": "  And I'm just gonna keep on waiting",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Underneath the mistletoe",
+      "chords": [
+        {
+          "chord": "Cm/Eb",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "I won't make a list and send it",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "To the North Pole for Saint Nick",
+      "chords": []
+    },
+    {
+      "lyrics": "  I won't even stay awake to",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Hear those magic reindeer click",
+      "chords": [
+        {
+          "chord": "Cm/Eb",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "'Cause I just want you here tonight",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 7
+        },
+        {
+          "chord": "B7",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "lyrics": "Holding on to me so tight",
+      "chords": [
+        {
+          "chord": "Em",
+          "position": 1
+        },
+        {
+          "chord": "Cm/Eb",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "lyrics": "What more can I do? Oh baby",
+      "chords": [
+        {
+          "chord": "G/D",
+          "position": 2
+        },
+        {
+          "chord": "E7",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "lyrics": "All I want for Christmas is you",
+      "chords": [
+        {
+          "chord": "Am",
+          "position": 0
+        },
+        {
+          "chord": "Cm6",
+          "position": 18
+        },
+        {
+          "chord": "G",
+          "position": 29
+        },
+        {
+          "chord": "Em",
+          "position": 32
+        }
+      ]
+    },
+    {
+      "lyrics": "You, baby",
+      "chords": [
+        {
+          "chord": "Am",
+          "position": 1
+        },
+        {
+          "chord": "D",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "section": "Fourth Part"
+    },
+    {
+      "lyrics": "   All the lights are shining",
+      "chords": [
+        {
+          "chord": "B7",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "So brightly everywhere",
+      "chords": [
+        {
+          "chord": "Em",
+          "position": 5
+        }
+      ]
+    },
+    {
+      "lyrics": "   And the sound of children's",
+      "chords": [
+        {
+          "chord": "B7",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Laughter fills the air",
+      "chords": [
+        {
+          "chord": "Em",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "      And everyone is singing",
+      "chords": [
+        {
+          "chord": "Cm/Eb",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "     I hear those sleigh bells ringing",
+      "chords": [
+        {
+          "chord": "G/D",
+          "position": 0
+        },
+        {
+          "chord": "E7",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "lyrics": "Santa, won't you bring me the one",
+      "chords": [
+        {
+          "chord": "Am",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "I  really need?",
+      "chords": []
+    },
+    {
+      "lyrics": "Won't you please bring my baby to me?",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "section": "Ending"
+    },
+    {
+      "lyrics": "I don't want a lot for Christmas",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "This is all I'm asking for",
+      "chords": []
+    },
+    {
+      "lyrics": "  I just want to see my baby",
+      "chords": [
+        {
+          "chord": "C",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "lyrics": "Standing right outside my door",
+      "chords": [
+        {
+          "chord": "Cm/Eb",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "lyrics": "I just want you for my own",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "B7",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "More than you could ever know",
+      "chords": [
+        {
+          "chord": "Em",
+          "position": 1
+        },
+        {
+          "chord": "Cm/Eb",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "lyrics": "    Make my wish come true",
+      "chords": [
+        {
+          "chord": "G/D",
+          "position": 0
+        },
+        {
+          "chord": "E7",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "lyrics": "Baby all I want for Christmas",
+      "chords": [
+        {
+          "chord": "Am",
+          "position": 5
+        },
+        {
+          "chord": "Cm6",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "lyrics": "Is you        baby",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 4
+        },
+        {
+          "chord": "Em",
+          "position": 7
+        },
+        {
+          "chord": "Am",
+          "position": 11
+        },
+        {
+          "chord": "D",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "lyrics": "All I want for Christmas is you, baby",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 14
+        },
+        {
+          "chord": "Em",
+          "position": 32
+        },
+        {
+          "chord": "Am",
+          "position": 39
+        }
+      ]
+    },
+    {
+      "lyrics": "",
+      "chords": [
+        {
+          "chord": "D",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "lyrics": "All I want for Christmas is you, baby",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "Em",
+          "position": 18
+        },
+        {
+          "chord": "Am",
+          "position": 29
+        },
+        {
+          "chord": "D",
+          "position": 34
+        }
+      ]
+    },
+    {
+      "lyrics": "All I want for Christmas is you, baby",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "Em",
+          "position": 18
+        },
+        {
+          "chord": "Am",
+          "position": 29
+        },
+        {
+          "chord": "D",
+          "position": 34
+        }
+      ]
+    },
+    {
+      "lyrics": "All I want for Christmas is you, baby",
+      "chords": [
+        {
+          "chord": "G",
+          "position": 0
+        },
+        {
+          "chord": "Em",
+          "position": 18
+        },
+        {
+          "chord": "Am",
+          "position": 29
+        },
+        {
+          "chord": "D",
+          "position": 34
+        },
+        {
+          "chord": "G",
+          "position": 38
+        }
+      ]
+    }
+  ]
+}

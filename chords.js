@@ -659,6 +659,14 @@ const CHORDS = {
         barre: null,
         baseFret: 1
     },
+    // Minor Sixth Chords
+    'Cm6': {
+        name: 'Cm6',
+        frets: [2, 3, 3, 3],      // A Eb G C (6th, b3, 5th, root) - same notes as Am7b5
+        fingers: [1, 3, 3, 3],
+        barre: { fret: 3, fromString: 1, toString: 3 },
+        baseFret: 1
+    },
     // Minor-major 7th (written "Gm7M" in Brazilian-style charts)
     'Gmmaj7': {
         name: 'Gmmaj7',
@@ -1919,6 +1927,15 @@ const CHORDS = {
         fingers: [1, 3, 1, 4],
         barre: null,
         baseFret: 1
+    },
+    // The ordinary Cm shape: on high-G the Eb on the C string (Eb4) is already
+    // the lowest note sounding, so Cm and Cm/Eb are the same shape here.
+    'Cm/Eb': {
+        name: 'Cm/Eb',
+        frets: [0, 3, 3, 3],
+        fingers: [0, 1, 1, 1],
+        barre: { fret: 3, fromString: 1, toString: 3 },
+        baseFret: 1
     }
 };
 
@@ -2039,6 +2056,16 @@ const LOW_G_CHORDS = {
         frets: [-1,3,1,4],
         fingers: [0,2,1,3],
         barre: null,
+        baseFret: 1,
+        lowG: true
+    },
+    'Cm/Eb': {
+        // x D#4 G4 C5  (1 finger)
+        // G muted: the open low G would sit under the Eb and take over the bass.
+        name: 'Cm/Eb',
+        frets: [-1,3,3,3],
+        fingers: [0,1,1,1],
+        barre: {fret: 3, fromString: 1, toString: 3},
         baseFret: 1,
         lowG: true
     },
